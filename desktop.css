@@ -1,0 +1,875 @@
+body {
+    margin: 0px;
+}
+
+#container {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* the nav bar start */
+
+#nav {
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    display: flex;
+    position: sticky;
+    top: 0px;
+    z-index: 9999;
+}
+
+.logoname {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.mainname {
+    margin-left: 20px;
+}
+
+.mainname:hover {
+    color: rgb(51, 195, 207);
+    margin-top: 10px;
+}
+
+.link {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+#link1 {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: rgb(51, 195, 207);
+    margin-left: 5px;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.navlink {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: rgb(37, 37, 37);
+    margin-left: 20px;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.navlink:hover {
+    margin-top: 10px;
+    color: rgb(51, 195, 207);
+}
+
+.toggle {
+    display: none;
+}
+
+
+/* the nav bar end */
+
+
+/* the banner start */
+
+.banner {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("image/carousel-1.jpg");
+    background-size: 100%;
+}
+
+.dark {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 0, 0, .7);
+}
+
+.text1 {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* this is for the title and text */
+
+.text2 {
+    width: 60%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+}
+
+.title1 {
+    color: rgb(51, 195, 207);
+    text-transform: uppercase;
+}
+
+.text4 {
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    /* font-size: 20px; */
+}
+
+.text5 {
+    color: white;
+    margin-top: -5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.but1 {
+    width: 60%;
+    height: 20%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+}
+
+.more {
+    width: 130px;
+    height: 50px;
+    background-color: rgb(51, 195, 207);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.read1 {
+    text-decoration: none;
+    color: white;
+}
+
+.more:hover {
+    background-color: white;
+    margin-top: 7px;
+}
+
+.more:hover .read1 {
+    color: black;
+}
+
+.arrow {
+    width: 10%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.backi {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+.forware {
+    width: 40px;
+    height: 40px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+}
+
+
+/* the banner end */
+
+
+/* the mainpage start */
+
+.mainpage {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#box {
+    width: 70%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box {
+    width: 24%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(240, 251, 252);
+}
+
+.mtext1 {
+    font-size: 13px;
+}
+
+.box:hover {
+    background-color: rgb(6, 187, 204);
+    margin-bottom: 10px;
+}
+
+.fa {
+    font-size: 30px;
+    color: rgb(6, 187, 204);
+}
+
+.box:hover .fa {
+    color: white;
+    margin-top: 15px;
+}
+
+.box:hover .title3 {
+    color: white;
+}
+
+.box:hover .mtext1 {
+    color: white;
+}
+
+
+/* the mainpage end */
+
+
+/* the about start */
+
+.about {
+    width: 90%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image1 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.image2 {
+    width: 80%;
+    height: 90%;
+}
+
+.image2:hover {
+    width: 85%;
+    height: 95%;
+    margin-left: 10px;
+}
+
+.about1 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+.title4 {
+    color: rgb(51, 195, 207);
+    font-weight: bold;
+}
+
+.text10 {
+    font-size: 13.5px;
+}
+
+
+/* the abou end */
+
+
+/* Courses Categories start */
+
+.courses {
+    width: 90%;
+    height: 470px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.page1 {
+    width: 100%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+}
+
+.page2 {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title12 {
+    color: rgb(51, 195, 207);
+}
+
+.title13 {
+    margin-top: -10px;
+}
+
+.courses1 {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.courses2 {
+    width: 39%;
+    height: 100%;
+    background-image: url("/image/cat-4.jpg");
+    background-size: 100%;
+}
+
+.courses2:hover {
+    background-size: 120%;
+}
+
+.big1 {
+    width: 100%;
+    height: 40%;
+    background-image: url("/image/cat-1.jpg");
+    background-size: 100%;
+}
+
+.big1:hover {
+    background-size: 110%;
+}
+
+.big2 {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.big3 {
+    width: 49%;
+    height: 100%;
+    background-image: url("/image/cat-2.jpg");
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin-top: 20px;
+}
+
+.big3:hover {
+    background-size: 110%;
+}
+
+.big4 {
+    width: 49%;
+    height: 100%;
+    background-image: url("/image/cat-3.jpg");
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin-top: 20px;
+}
+
+.big4:hover {
+    background-size: 110%;
+}
+
+
+/* Courses Categories end */
+
+
+/* popular courses start*/
+
+.popular {
+    width: 80%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.page101 {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+}
+
+.page102 {
+    width: 100%;
+    height: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pop {
+    width: 32%;
+    height: 100%;
+    background-color: rgb(240, 251, 252);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pop:hover {
+    background-color: rgb(51, 195, 207);
+}
+
+
+/* popular .courses end */
+
+
+/* the Testimonial start */
+
+.testi {
+    width: 80%;
+    height: 350px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.page103 {
+    width: 100%;
+    height: 70%;
+}
+
+
+/* the Testimonial end */
+
+
+/* comment start */
+
+.comment {
+    width: 80%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.page104 {
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.name {
+    width: 100%;
+    height: 40px;
+    margin-top: 5px;
+}
+
+.comment1 {
+    width: 100%;
+    height: 80px;
+    margin-top: 5px;
+}
+
+#send {
+    width: 120px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(240, 251, 252);
+    color: rgb(19, 18, 18);
+}
+
+#send:hover {
+    background-color: rgb(51, 195, 207);
+    color: white;
+}
+
+
+/* comment end */
+
+
+/* the end page start */
+
+.end {
+    width: 100%;
+    height: 350px;
+    background-color: rgb(24, 29, 56);
+}
+
+.quick {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+
+.blogs {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title45 {
+    font-weight: bold;
+}
+
+.yellow1 {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 400;
+    color: rgb(51, 195, 207);
+}
+
+.quickline {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 400;
+    color: white;
+}
+
+.paragraph30 {
+    font-size: 15px;
+    font-weight: 400;
+    color: white;
+}
+
+
+/* .fa {
+    width: 100%;
+    height: 20px;
+    border: 1px solid white;
+    color: white;
+}
+
+.fa-facebook {
+    color: white;
+} */
+
+#write {
+    width: 90%;
+    height: 40px;
+    background-color: rgb(37, 37, 37);
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+}
+
+#submi {
+    width: 120px;
+    height: 40px;
+    background-color: rgb(51, 195, 207);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+#submi:hover {
+    background-color: white;
+    color: black;
+}
+
+.copyright {
+    width: 100%;
+    height: 20%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.copy1 {
+    display: none;
+}
+
+
+/* the end page end */
+
+
+/* .......................ABOUT US.................... */
+
+.abanner {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("image/carousel-1.jpg");
+    background-size: 100%;
+    color: white;
+}
+
+.space {
+    margin-top: 10px;
+}
+
+
+/* ...................courses.php....................... */
+
+.menufood {
+    width: 90%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mhead {
+    width: 90%;
+    height: 200px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+
+.mtitle {
+    font-family: 'Pacifico', cursive;
+    color: rgb(6, 187, 204);
+    word-wrap: break-word;
+    font-size: 40px;
+}
+
+.mbody {
+    width: 90%;
+    height: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mfood {
+    width: 50%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu0 {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pic7 {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menupic {
+    width: 80%;
+    height: 80%;
+}
+
+.menutext {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+.ep {
+    width: 100%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.u {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.menutitle {
+    font-size: 30px;
+    word-wrap: break-word;
+    font-weight: bold;
+}
+
+.price0 {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.price {
+    font-size: 30px;
+    color: rgb(6, 187, 204);
+}
+
+hr {
+    width: 100%;
+    color: rgb(222, 226, 230);
+}
+
+.menutext2 {
+    color: rgb(102, 101, 101);
+    font-family: 'Pacifico', cursive;
+    word-wrap: break-word;
+}
+
+
+/* .................REGISTER.............................. */
+
+.reg {
+    width: 80%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+}
+
+.heg {
+    width: 80%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.border {
+    width: 70%;
+    border: 1px solid rgb(31, 38, 44);
+    display: flex;
+    align-items: center;
+    text-indent: 5px;
+}
+
+.flex {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.vlist {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(172, 229, 235);
+}
+
+.flexlist {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+}
+
+.flexlist1 {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.acc1 {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.status {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.time {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.view {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}

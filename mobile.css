@@ -1,0 +1,640 @@
+@media only screen and (max-width: 767px) {
+    #container {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    /* the nav bar start */
+    #nav {
+        width: 100%;
+        height: 60px;
+        background-color: white;
+        display: flex;
+        position: sticky;
+        top: 0px;
+        z-index: 9999;
+    }
+    .logoname {
+        width: 80%;
+        height: 100%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+    }
+    .mainname {
+        margin-left: 20px;
+    }
+    .link {
+        width: 0%;
+        height: 0%;
+        display: none;
+        justify-content: start;
+        align-items: center;
+    }
+    .toggle {
+        width: 20%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+    }
+    .mlink {
+        width: 90%;
+        height: 100vh;
+        background-color: rgb(255, 255, 255, .9);
+        position: absolute;
+        top: 60px;
+        left: 0px;
+        display: none;
+        flex-direction: column;
+    }
+    #link1 {
+        text-decoration: none;
+        text-transform: uppercase;
+        color: rgb(51, 195, 207);
+        margin-top: 20px;
+        margin-left: 10px;
+        font-size: 15px;
+        font-weight: 400;
+    }
+    .navlink {
+        text-decoration: none;
+        text-transform: uppercase;
+        color: rgb(37, 37, 37);
+        margin-top: 20px;
+        margin-left: 10px;
+        font-size: 15px;
+        font-weight: 400;
+    }
+    .navlink:hover {
+        margin-top: 10px;
+        color: rgb(51, 195, 207);
+    }
+    /* .toggle:hover .mlink {
+        display: flex;
+    } */
+    /* the nav bar end */
+    /* the banner start */
+    .banner {
+        width: 100%;
+        height: 500px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-image: url("image/carousel-1.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .dark {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(0, 0, 0, .7);
+    }
+    .text1 {
+        width: 100%;
+        height: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+    /* this is for the title and text */
+    .text2 {
+        width: 100%;
+        height: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        align-items: start;
+    }
+    .title1 {
+        color: rgb(51, 195, 207);
+        text-transform: uppercase;
+        margin-left: 10px;
+    }
+    .text4 {
+        color: white;
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: 30px;
+        margin-left: 10px;
+    }
+    .text5 {
+        color: white;
+        margin-top: -5px;
+        font-size: 15px;
+        font-weight: bold;
+        margin-left: 10px;
+    }
+    .but1 {
+        width: 100%;
+        height: 20%;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+    }
+    .more {
+        width: 130px;
+        height: 50px;
+        background-color: rgb(51, 195, 207);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .read1 {
+        text-decoration: none;
+        color: white;
+    }
+    .arrow {
+        width: 100%;
+        height: 20%;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    .backi {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid white;
+    }
+    .forware {
+        width: 40px;
+        height: 40px;
+        margin-top: 0px;
+        margin-left: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid white;
+    }
+    /* the banner end */
+    /* the mainpage start */
+    .mainpage {
+        width: 100%;
+        height: 850px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    #box {
+        width: 90%;
+        height: 90%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    .box {
+        width: 95%;
+        height: 24%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(240, 251, 252);
+    }
+    .mtext1 {
+        font-size: 15px;
+    }
+    .box:hover {
+        background-color: rgb(6, 187, 204);
+        margin-bottom: 10px;
+    }
+    .fa {
+        font-size: 20px;
+        color: rgb(6, 187, 204);
+    }
+    .box:hover .fa {
+        color: white;
+        margin-top: 15px;
+    }
+    .box:hover .title3 {
+        color: white;
+    }
+    .box:hover .mtext1 {
+        color: white;
+    }
+    /* the mainpage end */
+    /* the about start */
+    .about {
+        width: 95%;
+        height: 700px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .image1 {
+        width: 100%;
+        height: 40%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .image2 {
+        width: 90%;
+        height: 80%;
+    }
+    .image2:hover {
+        width: 95%;
+        height: 85%;
+        margin-left: 0px;
+    }
+    .about1 {
+        width: 90%;
+        height: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+    .title4 {
+        color: rgb(51, 195, 207);
+        font-weight: bold;
+    }
+    .text10 {
+        font-size: 15px;
+    }
+    /* the abou end */
+    /* Courses Categories start */
+    .courses {
+        width: 90%;
+        height: 890px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .page1 {
+        width: 100%;
+        height: 20%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: end;
+    }
+    .page2 {
+        width: 100%;
+        height: 80%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .courses1 {
+        width: 100%;
+        height: 60%;
+        display: flex;
+        flex-direction: column;
+    }
+    .courses2 {
+        width: 100%;
+        height: 38%;
+        background-image: url("/image/cat-4.jpg");
+        background-size: 100%;
+    }
+    .big1 {
+        width: 100%;
+        height: 30%;
+        background-image: url("/image/cat-1.jpg");
+        background-size: 100%;
+    }
+    .big1:hover {
+        background-size: 110%;
+    }
+    .big2 {
+        width: 100%;
+        height: 70%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: space-evenly;
+    }
+    .big3 {
+        width: 100%;
+        height: 49.5%;
+        background-image: url("/image/cat-2.jpg");
+        background-size: 100%;
+        background-repeat: no-repeat;
+        margin-top: 20px;
+    }
+    .big3:hover {
+        background-size: 110%;
+    }
+    .big4 {
+        width: 100%;
+        height: 49%;
+        background-image: url("/image/cat-3.jpg");
+        background-size: 100%;
+        background-repeat: no-repeat;
+        margin-top: 20px;
+    }
+    .big4:hover {
+        background-size: 110%;
+    }
+    /* Courses Categories end */
+    /* popular courses start*/
+    .popular {
+        width: 90%;
+        height: 800px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .page101 {
+        width: 100%;
+        height: 20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        align-items: center;
+    }
+    .page102 {
+        width: 100%;
+        height: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    .pop {
+        width: 100%;
+        height: 32%;
+        background-color: rgb(240, 251, 252);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    /* comment start */
+    .comment {
+        width: 80%;
+        height: 400px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .page104 {
+        width: 100%;
+        height: 70%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .name {
+        width: 100%;
+        height: 40px;
+        margin-top: 5px;
+    }
+    .comment1 {
+        width: 100%;
+        height: 80px;
+        margin-top: 5px;
+    }
+    #send {
+        width: 120px;
+        height: 40px;
+        border: none;
+        border-radius: 5px;
+        background-color: rgb(240, 251, 252);
+        color: rgb(19, 18, 18);
+    }
+    #send:hover {
+        background-color: rgb(51, 195, 207);
+        color: white;
+    }
+    /* comment end */
+    .end {
+        width: 100%;
+        height: 800px;
+        background-color: rgb(24, 29, 56);
+    }
+    .quick {
+        width: 100%;
+        height: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        align-items: center;
+        color: white;
+    }
+    .blogs {
+        width: 100%;
+        height: 30%;
+        /* margin-left: 20px; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+    .title45 {
+        font-weight: bold;
+        font-size: 25px;
+        margin-bottom: 20px;
+        margin-left: 20px;
+    }
+    .yellow1 {
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: bold;
+        color: rgb(51, 195, 207);
+        margin-left: 20px;
+    }
+    .quickline {
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: bold;
+        color: white;
+        margin-left: 20px;
+    }
+    .paragraph30 {
+        font-size: 16px;
+        font-weight: bold;
+        color: white;
+        margin-left: 20px;
+        word-wrap: break-word;
+    }
+    /* .fa {
+        width: 90%;
+        height: 20px;
+        border: 1px solid white;
+        margin-left: 20px;
+    }
+    .fa-facebook {
+        color: white;
+    } */
+    #write {
+        width: 90%;
+        height: 50px;
+        background-color: rgb(37, 37, 37);
+        border: 1px solid white;
+        border-radius: 5px;
+        color: white;
+        margin-left: 20px;
+    }
+    #submi {
+        width: 150px;
+        height: 50px;
+        background-color: rgb(51, 195, 207);
+        border: none;
+        border-radius: 5px;
+        color: white;
+        text-transform: uppercase;
+        margin-top: 10px;
+        margin-left: 20px;
+    }
+    #submi:hover {
+        background-color: white;
+        color: black;
+    }
+    .copyright {
+        width: 100%;
+        height: 20%;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        align-items: center;
+    }
+    .copy {
+        display: none;
+    }
+    .copy1 {
+        display: flex;
+        margin-top: -10px;
+    }
+    /* .......................ABOUT US.................... */
+    .abanner {
+        width: 100%;
+        height: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url("image/carousel-1.jpg");
+        background-size: cover;
+        color: white;
+    }
+    .space {
+        margin-top: 10px;
+    }
+    /* ...................courses.php....................... */
+    .menufood {
+        width: 100%;
+        height: fit-content;
+        margin-top: 10px;
+    }
+    .mhead {
+        width: 90%;
+        height: 100px;
+        display: flex;
+        align-items: end;
+        justify-content: center;
+    }
+    .mtitle {
+        font-family: 'Pacifico', cursive;
+        color: rgb(6, 187, 204);
+        word-wrap: break-word;
+        font-size: 40px;
+    }
+    .mbody {
+        width: 100%;
+        height: 90%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+    .mfood {
+        width: 45%;
+        height: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .menu0 {
+        width: 100%;
+        height: 120px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .pic7 {
+        width: 20%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .menupic {
+        width: 80%;
+        height: 80%;
+    }
+    .menutext {
+        width: 80%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .ep {
+        width: 100%;
+        height: 40%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .u {
+        width: 70%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .menutitle {
+        font-size: 20px;
+        word-wrap: break-word;
+        font-weight: bold;
+    }
+    .price0 {
+        width: 30%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .price {
+        font-size: 20px;
+        color: rgb(6, 187, 204);
+    }
+    hr {
+        width: 90%;
+        color: rgb(128, 130, 133);
+    }
+    .menutext2 {
+        color: rgb(102, 101, 101);
+        font-family: 'Pacifico', cursive;
+        word-wrap: break-word;
+    }
+}
